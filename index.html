@@ -684,6 +684,7 @@ async function loadSidebarUser() {
       $('studentNav').classList.remove('hidden');
       loadStudentView(me);
     } else {
+      function loadAdminView(me) {}
       loadAdminView(me);
     }
   } catch { api.logout(); }
