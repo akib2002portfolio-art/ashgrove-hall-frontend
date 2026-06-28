@@ -2,6 +2,8 @@
 
 Static HTML/JS frontend. No build step required. Works with the `hall-backend` API.
 
+Live Demo: https://ashgrove-hall-frontend.vercel.app/
+
 ---
 
 ## File Structure
